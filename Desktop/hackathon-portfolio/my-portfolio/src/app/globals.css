@@ -1,0 +1,42 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base{
+    body{
+        color: #000000;
+        /* background-color: #facec8 */
+        background-color: #FBC9C2;
+    }
+}
+
+@layer components{
+    .menuLink{
+        @apply cursor-pointer underline hover:text-[#807979]
+    }
+    .tags{
+        background-color: #1dec0e;
+        margin-right: 0.5rem;
+        margin-top: 0.5rem;
+        padding: 3px 10px;
+        display: inline block;
+        color: rgb(255, 255, 255);
+        font-size: 12px;
+    }
+    .tags:last-child{
+        margin-right: 0;
+    }
+    .tags:nth-child(2){
+        background-color:rgb(163, 56, 234);
+    }
+    .tags:nth-child(3){
+        background-color:rgb(241, 160, 20);
+    }
+    .tags:nth-child(4){
+        background-color:rgb(52, 154, 232);
+    }
+    .tags:nth-child(5){
+        background-color:rgb(243, 82, 192);
+    }
+
+}
